@@ -65,3 +65,79 @@ The complete analysis and visualisations are available in the Jupyter Notebook f
 Author
 
 Flavia D
+
+
+---
+
+Task 2 – Customer Segmentation Analysis
+
+Project Overview
+
+Performed customer segmentation using the Online Retail dataset to identify customer purchasing patterns and behaviour.
+
+Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+Activities Performed
+
+- Data loading and inspection
+- Missing value handling
+- RFM (Recency, Frequency, Monetary) analysis
+- Feature standardization using StandardScaler
+- Elbow Method for selecting clusters
+- K-Means clustering
+- Customer segment profiling
+- Marketing recommendations
+
+Results
+
+Identified four customer segments and developed targeted marketing recommendations to improve customer retention and business performance.
+
+Notebook: "Flavia_Task2_Customer_Segmentation.ipynb"
+
+---
+
+Task 3 – Data Cleaning
+
+Project Overview
+
+Performed data cleaning on the Online Retail dataset to improve data quality, consistency and reliability.
+
+Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Google Colab
+
+Activities Performed
+
+- Data quality assessment
+- Missing value handling
+- Duplicate removal
+- Data type correction
+- Invalid value detection and removal
+- Outlier detection using IQR
+- Outlier capping
+- Before-and-after data comparison
+- Exporting the cleaned dataset as CSV
+
+Final Dataset
+
+- Records: 392,662
+- Columns: 8
+- Missing values: 0
+- Duplicate rows: 0
+
+Files
+
+- Notebook: "Flavia_Task3_Data_Cleaning.ipynb"
+- Cleaned dataset: "Flavia_Cleaned_Online_Retail.zip"
+  
